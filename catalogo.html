@@ -28,7 +28,7 @@ footer h2 { font-size: clamp(1.35rem, 4vw, 2rem); margin: 0 0 18px }
 .contacts .whatsapp { background: #111; color: #fff }
 .contacts a:focus-visible { outline: 2px solid #111; outline-offset: 3px }
 @media (max-width: 460px) { .contacts { flex-direction: column } }
-article img[src$="cruz-sagrada-14-cm.jpg"] { aspect-ratio: 3 / 4; width: min(100%, 210px); }
+article img.portrait { aspect-ratio: 3 / 4; width: min(100%, 210px); }
 </style>
 <main>
 <header>
@@ -62,10 +62,16 @@ function productCard(product) {
   const card = document.createElement('article');
   if (product.imagem) {
     const photo = document.createElement('img');
-    photo.src = product.imagem;
     photo.alt = product.nome;
     photo.loading = 'lazy';
+    photo.addEventListener('load', () => {
+      photo.classList.toggle('portrait', photo.naturalHeight > photo.naturalWidth);
+    }, { once: true });
+    photo.addEventListener('error', () => {
+      photo.replaceWith(textElement('div', 'Foto indisponível', 'photo-placeholder'));
+    }, { once: true });
     card.append(photo);
+    photo.src = product.imagem;
   } else {
     card.append(textElement('div', 'Foto em breve', 'photo-placeholder'));
   }
@@ -75,7 +81,9 @@ function productCard(product) {
   for (const count of [1, 3, 5, 10]) {
     const tier = document.createElement('div');
     tier.append(textElement('dt', count === 1 ? '1 peça' : count + '+ peças'));
-    tier.append(textElement('dd', money.format(product.precosPorPeca[count])));
+    const price = product.precosPorPeca?.[count];
+    const priceLabel = Number.isFinite(price) && price > 0 ? money.format(price) : 'Sob consulta';
+    tier.append(textElement('dd', priceLabel));
     tiers.append(tier);
   }
   card.append(tiers);
@@ -87,13 +95,21 @@ async function loadCatalog() {
   if (location.protocol === 'file:') {
     return JSON.parse(document.querySelector('#offline').textContent);
   }
-  const response = await fetch('./produtos.json');
+  const response = await fetch('./produtos.json', { cache: 'no-cache' });
   if (!response.ok) throw new Error('Falha ao carregar os produtos');
   return response.json();
 }
 
 loadCatalog().then(products => {
-  listing.replaceChildren(...products.map(productCard));
+  if (!Array.isArray(products)) throw new Error('Formato inválido do catálogo');
+  const sortedProducts = products
+    .filter(product => typeof product?.nome === 'string' && product.nome.trim())
+    .sort((first, second) => first.nome.localeCompare(second.nome, 'pt-BR'));
+  if (!sortedProducts.length) {
+    status.textContent = 'Nenhum produto disponível no momento.';
+    return;
+  }
+  listing.replaceChildren(...sortedProducts.map(productCard));
 }).catch(() => {
   status.textContent = 'Não foi possível carregar o catálogo. Recarregue a página para tentar novamente.';
 });
