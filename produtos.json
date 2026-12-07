@@ -1,7 +1,7 @@
 [
   {
     "nome": "Bom Pastor",
-    "imagem": "imagens/produtos/bom-pastor.jpg",
+    "imagem": "imagens/produtos/bom-pastor.png",
     "precosPorPeca": {
       "1": 32,
       "3": 30,
@@ -11,7 +11,7 @@
   },
   {
     "nome": "Busto São Miguel 14 cm",
-    "imagem": "imagens/produtos/busto-sao-miguel-14-cm.jpg",
+    "imagem": "imagens/produtos/busto-sao-miguel-14-cm.png",
     "precosPorPeca": {
       "1": 40,
       "3": 38,
@@ -21,7 +21,7 @@
   },
   {
     "nome": "Chaveiro Cruz Foi por você",
-    "imagem": "imagens/produtos/chaveiro-cruz-foi-por-voce.jpg",
+    "imagem": "imagens/produtos/chaveiro-cruz-foi-por-voce.png",
     "precosPorPeca": {
       "1": 8,
       "3": 7,
@@ -31,7 +31,7 @@
   },
   {
     "nome": "Chaveiro Cruz Jesus Vive",
-    "imagem": "imagens/produtos/chaveiro-cruz-jesus-vive.jpg",
+    "imagem": "imagens/produtos/chaveiro-cruz-jesus-vive.png",
     "precosPorPeca": {
       "1": 8,
       "3": 7,
@@ -41,7 +41,7 @@
   },
   {
     "nome": "Chaveiro EJC",
-    "imagem": "imagens/produtos/chaveiro-ejc.jpg",
+    "imagem": "imagens/produtos/chaveiro-ejc.png",
     "precosPorPeca": {
       "1": 8,
       "3": 7,
@@ -51,7 +51,7 @@
   },
   {
     "nome": "Chaveiro Nome Jesus",
-    "imagem": "imagens/produtos/chaveiro-nome-jesus.jpg",
+    "imagem": "imagens/produtos/chaveiro-nome-jesus.png",
     "precosPorPeca": {
       "1": 8,
       "3": 7,
@@ -61,7 +61,7 @@
   },
   {
     "nome": "Chaveiro Nossa Senhora Aparecida Duplo",
-    "imagem": "imagens/produtos/chaveiro-nossa-senhora-aparecida-duplo.jpg",
+    "imagem": "imagens/produtos/chaveiro-nossa-senhora-aparecida-duplo.png",
     "precosPorPeca": {
       "1": 8,
       "3": 7,
@@ -71,7 +71,7 @@
   },
   {
     "nome": "Chaveiro Nossa Senhora Aparecida Simples",
-    "imagem": "imagens/produtos/chaveiro-nossa-senhora-aparecida-simples.jpg",
+    "imagem": "imagens/produtos/chaveiro-nossa-senhora-aparecida-simples.png",
     "precosPorPeca": {
       "1": 6,
       "3": 5,
@@ -81,7 +81,7 @@
   },
   {
     "nome": "Chaveiro Rosa",
-    "imagem": "imagens/produtos/chaveiro-rosa.jpg",
+    "imagem": "imagens/produtos/chaveiro-rosa.png",
     "precosPorPeca": {
       "1": 8,
       "3": 7,
@@ -91,7 +91,7 @@
   },
   {
     "nome": "Chaveiro Rosa Completo",
-    "imagem": "imagens/produtos/chaveiro-rosa-completo.jpg",
+    "imagem": "imagens/produtos/chaveiro-rosa-completo.png",
     "precosPorPeca": {
       "1": 8,
       "3": 7,
@@ -101,7 +101,7 @@
   },
   {
     "nome": "Cordeiro e a Cruz",
-    "imagem": "imagens/produtos/cordeiro-e-a-cruz.jpg",
+    "imagem": "imagens/produtos/cordeiro-e-a-cruz.png",
     "precosPorPeca": {
       "1": 18,
       "3": 16,
@@ -131,7 +131,7 @@
   },
   {
     "nome": "Jesus Sentado",
-    "imagem": "imagens/produtos/jesus-sentado.jpg",
+    "imagem": "imagens/produtos/jesus-sentado.png",
     "precosPorPeca": {
       "1": 25,
       "3": 23,
@@ -141,7 +141,7 @@
   },
   {
     "nome": "Leão de Judá",
-    "imagem": "imagens/produtos/leao-de-juda.jpg",
+    "imagem": "imagens/produtos/leao-de-juda.png",
     "precosPorPeca": {
       "1": 35,
       "3": 33,
@@ -151,7 +151,7 @@
   },
   {
     "nome": "Nossa Senhora",
-    "imagem": "imagens/produtos/nossa-senhora.jpg",
+    "imagem": "imagens/produtos/nossa-senhora.png",
     "precosPorPeca": {
       "1": 18,
       "3": 16,
@@ -161,7 +161,7 @@
   },
   {
     "nome": "Pequeno Príncipe",
-    "imagem": "imagens/produtos/pequeno-principe.jpg",
+    "imagem": "imagens/produtos/pequeno-principe.png",
     "precosPorPeca": {
       "1": 28,
       "3": 26,
@@ -181,7 +181,7 @@
   },
   {
     "nome": "Rosa Abstrata 13 cm",
-    "imagem": "imagens/produtos/rosa-abstrata-13-cm.jpg",
+    "imagem": "imagens/produtos/rosa-abstrata-13-cm.png",
     "precosPorPeca": {
       "1": 26,
       "3": 24,
@@ -191,7 +191,7 @@
   },
   {
     "nome": "Sagrada Família 14 cm",
-    "imagem": "imagens/produtos/sagrada-familia-14-cm.jpg",
+    "imagem": "imagens/produtos/sagrada-familia-14-cm.png",
     "precosPorPeca": {
       "1": 45,
       "3": 43,
@@ -201,7 +201,7 @@
   },
   {
     "nome": "Sagrada Família Poligonal 10 cm",
-    "imagem": "imagens/produtos/sagrada-familia-poligonal-10-cm.jpg",
+    "imagem": "imagens/produtos/sagrada-familia-poligonal-10-cm.png",
     "precosPorPeca": {
       "1": 25,
       "3": 23,
