@@ -120,6 +120,16 @@
     }
   },
   {
+    "nome": "Cubo Infinito Hexagonal",
+    "imagem": "imagens/produtos/cubo-infinito-hexagonal.jpg",
+    "precosPorPeca": {
+      "1": 25,
+      "3": 23,
+      "5": 21,
+      "10": 19
+    }
+  },
+  {
     "nome": "Espírito Santo – Pomba da Paz 14 cm",
     "imagem": null,
     "precosPorPeca": {
