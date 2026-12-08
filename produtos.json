@@ -70,6 +70,16 @@
     }
   },
   {
+    "nome": "Chaveiro Fluminense",
+    "imagem": null,
+    "precosPorPeca": {
+      "1": 10,
+      "3": 8,
+      "5": 6,
+      "10": 4
+    }
+  },
+  {
     "nome": "Chaveiro Nome Jesus",
     "imagem": "imagens/produtos/chaveiro-nome-jesus.png",
     "precosPorPeca": {
