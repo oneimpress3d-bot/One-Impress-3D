@@ -80,6 +80,16 @@
     }
   },
   {
+    "nome": "Chaveiro Polvo Articulado",
+    "imagem": "imagens/produtos/chaveiro-polvo-articulado.jpg",
+    "precosPorPeca": {
+      "1": 14,
+      "3": 12,
+      "5": 10,
+      "10": 8
+    }
+  },
+  {
     "nome": "Chaveiro Rosa",
     "imagem": "imagens/produtos/chaveiro-rosa.png",
     "precosPorPeca": {
