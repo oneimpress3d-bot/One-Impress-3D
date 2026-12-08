@@ -1,117 +1,93 @@
-<!doctype html>
-<html lang="pt-BR">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Catálogo | One Impress 3D</title>
-<style>
-* { box-sizing: border-box }
-body { margin: 0; background: #fff; color: #111; font: 16px/1.5 Arial, sans-serif }
-main { max-width: 1080px; margin: auto; padding: 24px 18px }
-header { text-align: center; border-bottom: 1px solid #ddd; padding: 10px 0 20px }
-.logo { display: block; width: 190px; height: auto; margin: auto }
-h1 { font-size: clamp(2.3rem, 7vw, 3.8rem); font-weight: 500; line-height: 1; margin: 10px 0 }
-h2 { font-size: 1.12rem; line-height: 1.3; margin: 0 }
-p, dl { margin: 0 }
-a { color: inherit }
-#products { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 14px; margin: 16px 0 32px }
-article { display: grid; align-content: start; gap: 10px; padding: 12px; border: 1px solid #ccc }
-article img, .photo-placeholder { display: block; width: min(100%, 264px); margin-inline: auto; aspect-ratio: 216 / 143; object-fit: contain }
-.photo-placeholder { display: grid; place-items: center; border: 1px solid #ddd; color: #555 }
-.tiers { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 6px 0; padding: 8px 0; border-block: 1px solid #ddd }
-dt, #status { font-size: .875rem; color: #444 }
-dd { margin: 0; font-size: 1.2rem; font-weight: bold }
-#status:empty { display: none }
-footer { text-align: center; background: #f4f4f4; border: 1px solid #ddd; padding: 32px 16px; margin-top: 36px }
-footer h2 { font-size: clamp(1.35rem, 4vw, 2rem); margin: 0 0 18px }
-.contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px }
-.contacts a { display: inline-block; border: 1px solid #111; border-radius: 4px; padding: 12px 18px; font-weight: bold; text-decoration: none }
-.contacts .whatsapp { background: #111; color: #fff }
-.contacts a:focus-visible { outline: 2px solid #111; outline-offset: 3px }
-@media (max-width: 460px) { .contacts { flex-direction: column } }
-article img.portrait { aspect-ratio: 3 / 4; width: min(100%, 210px); }
-</style>
-<main>
-<header>
-<a href="./index.html"><img class="logo" src="imagens/logo-one-impress-3d.jpg" alt="One Impress 3D" width="240" height="137"></a>
-<h1>Catálogo</h1>
-</header>
-<p id="status" role="status"></p>
-<div id="products"></div>
-<footer>
-<h2>Fale com a One Impress 3D</h2>
-<div class="contacts">
-<a class="whatsapp" href="https://wa.me/5586981802347">Falar no WhatsApp</a>
-<a href="https://www.instagram.com/oneimpress3d/">Instagram @oneimpress3d</a>
-</div>
-</footer>
-</main>
-<script id="offline" type="application/json">[{"nome":"Bom Pastor","imagem":"imagens/produtos/bom-pastor.png","precosPorPeca":{"1":32,"3":30,"5":28,"10":26}},{"nome":"Busto São Miguel 14 cm","imagem":"imagens/produtos/busto-sao-miguel-14-cm.png","precosPorPeca":{"1":40,"3":38,"5":36,"10":34}},{"nome":"Chaveiro Botafogo","imagem":null,"precosPorPeca":{"1":10,"3":8,"5":6,"10":4}},{"nome":"Chaveiro Cruz Foi por você","imagem":"imagens/produtos/chaveiro-cruz-foi-por-voce.png","precosPorPeca":{"1":8,"3":7,"5":6,"10":4}},{"nome":"Chaveiro Cruz Jesus Vive","imagem":"imagens/produtos/chaveiro-cruz-jesus-vive.png","precosPorPeca":{"1":8,"3":7,"5":6,"10":4}},{"nome":"Chaveiro do Vasco","imagem":null,"precosPorPeca":{"1":10,"3":8,"5":6,"10":4}},{"nome":"Chaveiro EJC","imagem":"imagens/produtos/chaveiro-ejc.png","precosPorPeca":{"1":8,"3":7,"5":6,"10":4}},{"nome":"Chaveiro Flamengo","imagem":null,"precosPorPeca":{"1":10,"3":8,"5":6,"10":4}},{"nome":"Chaveiro Fluminense","imagem":null,"precosPorPeca":{"1":10,"3":8,"5":6,"10":4}},{"nome":"Chaveiro Nome Jesus","imagem":"imagens/produtos/chaveiro-nome-jesus.png","precosPorPeca":{"1":8,"3":7,"5":6,"10":4}},{"nome":"Chaveiro Nossa Senhora Aparecida Duplo","imagem":"imagens/produtos/chaveiro-nossa-senhora-aparecida-duplo.png","precosPorPeca":{"1":8,"3":7,"5":6,"10":4}},{"nome":"Chaveiro Nossa Senhora Aparecida Simples","imagem":"imagens/produtos/chaveiro-nossa-senhora-aparecida-simples.png","precosPorPeca":{"1":6,"3":5,"5":4,"10":3}},{"nome":"Chaveiro Polvo Articulado","imagem":"imagens/produtos/chaveiro-polvo-articulado.jpg","precosPorPeca":{"1":14,"3":12,"5":10,"10":8}},{"nome":"Chaveiro Rosa","imagem":"imagens/produtos/chaveiro-rosa.png","precosPorPeca":{"1":8,"3":7,"5":6,"10":4}},{"nome":"Chaveiro Rosa Completo","imagem":"imagens/produtos/chaveiro-rosa-completo.png","precosPorPeca":{"1":8,"3":7,"5":6,"10":4}},{"nome":"Cordeiro e a Cruz","imagem":"imagens/produtos/cordeiro-e-a-cruz.png","precosPorPeca":{"1":18,"3":16,"5":15,"10":14}},{"nome":"Cruz Sagrada 14 cm","imagem":"imagens/produtos/cruz-sagrada-14-cm.jpg","precosPorPeca":{"1":30,"3":28,"5":26,"10":24}},{"nome":"Cubo Infinito Hexagonal","imagem":"imagens/produtos/cubo-infinito-hexagonal.jpg","precosPorPeca":{"1":25,"3":23,"5":21,"10":19}},{"nome":"Espírito Santo – Pomba da Paz 14 cm","imagem":null,"precosPorPeca":{"1":32,"3":30,"5":28,"10":26}},{"nome":"Jesus Sentado","imagem":"imagens/produtos/jesus-sentado.png","precosPorPeca":{"1":25,"3":23,"5":21,"10":19}},{"nome":"Leão de Judá","imagem":"imagens/produtos/leao-de-juda.png","precosPorPeca":{"1":35,"3":33,"5":31,"10":29}},{"nome":"Nossa Senhora","imagem":"imagens/produtos/nossa-senhora.png","precosPorPeca":{"1":18,"3":16,"5":14,"10":12}},{"nome":"Pequeno Príncipe","imagem":"imagens/produtos/pequeno-principe.png","precosPorPeca":{"1":28,"3":26,"5":24,"10":22}},{"nome":"Porta-Terço Nossa Senhora","imagem":null,"precosPorPeca":{"1":28,"3":26,"5":24,"10":22}},{"nome":"Rosa Abstrata 13 cm","imagem":"imagens/produtos/rosa-abstrata-13-cm.png","precosPorPeca":{"1":26,"3":24,"5":22,"10":20}},{"nome":"Sagrada Família 14 cm","imagem":"imagens/produtos/sagrada-familia-14-cm.png","precosPorPeca":{"1":45,"3":43,"5":41,"10":39}},{"nome":"Sagrada Família Poligonal 10 cm","imagem":"imagens/produtos/sagrada-familia-poligonal-10-cm.png","precosPorPeca":{"1":25,"3":23,"5":21,"10":19}},{"nome":"Santo Cristo","imagem":null,"precosPorPeca":{"1":45,"3":43,"5":41,"10":39}}]</script>
-<script>
-const listing = document.querySelector('#products');
-const status = document.querySelector('#status');
-const money = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Catálogo | One Impress 3D</title><style>
+:root{color-scheme:light;--ink:#181818;--muted:#555;--line:#e3e3e3;--photo:#ededed;--paper:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 "Times New Roman",Times,serif}a{color:inherit}a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+main{max-width:1060px;margin:auto;padding:0 clamp(16px,4vw,48px)}.cover{min-height:clamp(360px,68svh,570px);padding:60px 0 34px;display:grid;justify-items:center;align-content:center;text-align:center;gap:15px;border-bottom:1px solid var(--line)}.logo{width:min(230px,65vw);height:auto;margin:0 auto}.cover h1{font-size:clamp(58px,10vw,108px);font-weight:400;line-height:.95;letter-spacing:-.06em;margin:0 0 10px}.cover a,footer a{text-underline-offset:5px}
+nav{padding:28px 0;border-bottom:1px solid var(--line)}nav h2{font-size:25px;font-weight:400;margin:0 0 12px}nav a{display:inline-flex;align-items:center;min-height:42px;padding:7px 16px;border:1px solid var(--line);border-radius:99px;margin:0 6px 8px 0;text-decoration:none}nav a:hover{background:#f3f3f3}
+section{padding:34px 0 42px;border-bottom:1px solid var(--line);scroll-margin-top:12px}section>h2{font-size:clamp(30px,5vw,46px);line-height:1.08;font-weight:400;letter-spacing:-.035em;margin:0 0 20px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{display:grid;grid-template-columns:minmax(0,43%) minmax(0,1fr);gap:clamp(10px,2vw,18px);border:1px solid var(--line);border-radius:12px;padding:10px;overflow:hidden}.photo{display:grid;place-items:center;width:100%;height:145px;border-radius:7px;background:var(--photo);color:var(--muted);text-align:center;overflow:hidden}.photo img{display:block;width:100%;height:100%;object-fit:contain}.info{align-self:center}.card h3{font-size:clamp(16px,2vw,20px);font-weight:400;line-height:1.13;margin:0 0 6px;overflow-wrap:anywhere}.unit{font-size:26px;font-weight:bold;line-height:1.05;margin:0}.label{margin:2px 0 6px}.label,.tier{font-size:14px;color:var(--muted)}.tier{margin:1px 0}footer{padding:30px 0 40px;display:flex;gap:12px 24px;flex-wrap:wrap}footer a:first-child{font-weight:bold}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.photo{height:138px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-function textElement(tag, text, className) {
-  const element = document.createElement(tag);
-  element.textContent = text;
-  if (className) element.className = className;
-  return element;
+.photo{position:relative}.photo:has(img){background:transparent}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center}
+
+:root{--paper:#f5f5f5;--ink:#191919;--muted:#515151;--line:#dedede;--accent:#343434;--accent-hover:#232323;--photo:#ededed}
+body{background:var(--paper)}
+main{padding-top:18px}
+.cover{position:relative;min-height:clamp(350px,65svh,545px);padding:56px 20px;gap:20px;isolation:isolate;border:1px solid #dedede;border-radius:26px;background:radial-gradient(ellipse at 82% 0%,#e9e9e9 0%,transparent 62%),linear-gradient(145deg,#fff,#efefef)}
+.cover .logo{mix-blend-mode:multiply}
+.cover h1{margin:0;font-size:clamp(60px,11vw,116px);letter-spacing:-.062em}
+.contact-actions{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.contact-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:10px 19px;border:1px solid transparent;border-radius:999px;font-weight:bold;line-height:1.15;text-decoration:none;transition:background-color .18s,color .18s}
+.contact-button svg{width:17px;height:17px;flex:none}
+.contact-button.whatsapp{background:var(--accent);color:#fff}
+.contact-button.whatsapp:hover{background:var(--accent-hover)}
+.contact-button.instagram{background:#fff;color:var(--ink);border-color:#d1d1d1}
+.contact-button.instagram:hover{background:#eeeeee}
+nav{padding:23px 0 20px}
+nav a{background:#fff;border-color:#d9d9d9}
+nav a:hover{background:#eeeeee}
+section{padding-top:32px}section>h2{color:#2b2b2b}
+.card{background:#fff;border-color:#e0e0e0;border-radius:16px;padding:12px}
+.unit{color:#303030}
+footer{margin:24px 0 32px;padding:26px 20px;background:#292929;color:white;border:0;border-radius:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+footer h2{font-size:clamp(22px,4vw,31px);font-weight:400;line-height:1.1;margin:0}
+footer .contact-button.whatsapp{background:#eeeeee;color:#272727}
+footer .contact-button.whatsapp:hover{background:#dcdcdc}
+footer .contact-button.instagram{border-color:#a1a1a1;background:transparent;color:#fff}
+footer .contact-button.instagram:hover{background:#444444}
+footer a:focus-visible{outline-color:white}
+@media(max-width:520px){main{padding-top:10px}.cover{border-radius:18px;padding:44px 12px}.contact-button{padding-inline:14px}footer{justify-content:center;text-align:center}}
+
+</style><main><header class="cover"><img class="logo" src="imagens/logo-one-impress-3d.jpg" loading="eager" alt="One Impress 3D"><h1>Catálogo</h1><div class="contact-actions"><a class="contact-button whatsapp" href="https://wa.me/5586981802347"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.7a8 8 0 0 1-11.9 7L4 20l1.2-3.9A8 8 0 1 1 20 11.7Z"/><path d="M9 8.3c.2-.2.5-.2.7.1l.9 1.4-.6.8c.5 1.1 1.2 1.8 2.3 2.4l.9-.7 1.4.9c.3.2.3.5.1.7-.7.7-1.6.9-2.4.5-2.4-1.1-3.4-2.1-4.1-4.1-.2-.7.1-1.5.8-2Z"/></svg>WhatsApp</a><a class="contact-button instagram" href="https://www.instagram.com/oneimpress3d/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r=".7" fill="currentColor"/></svg>Instagram</a></div></header><nav aria-label="Categorias"><h2>Categorias</h2><a href="#chaveiros">Chaveiros</a><a href="#pecas-religiosas">Peças Religiosas</a><a href="#decoracao-e-presentes">Decoração e Presentes</a><a href="#brinquedos">Brinquedos</a></nav><section id="chaveiros"><h2>Chaveiros</h2><div class="grid"><article class="card"><div class="photo" style="">Foto em breve</div><div class="info"><h3>Chaveiro Botafogo</h3><p class="unit">R$ 10,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 24,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Chaveiro Cruz Foi por você" src="imagens/produtos/chaveiro-cruz-foi-por-voce.png" loading="lazy"></div><div class="info"><h3>Chaveiro Cruz Foi por você</h3><p class="unit">R$ 8,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 21,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Chaveiro Cruz Jesus Vive" src="imagens/produtos/chaveiro-cruz-jesus-vive.png" loading="lazy"></div><div class="info"><h3>Chaveiro Cruz Jesus Vive</h3><p class="unit">R$ 8,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 21,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article><article class="card"><div class="photo" style="">Foto em breve</div><div class="info"><h3>Chaveiro do Vasco</h3><p class="unit">R$ 10,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 24,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Chaveiro EJC" src="imagens/produtos/chaveiro-ejc.png" loading="lazy"></div><div class="info"><h3>Chaveiro EJC</h3><p class="unit">R$ 8,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 21,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article><article class="card"><div class="photo" style="">Foto em breve</div><div class="info"><h3>Chaveiro Flamengo</h3><p class="unit">R$ 10,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 24,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article><article class="card"><div class="photo" style="">Foto em breve</div><div class="info"><h3>Chaveiro Fluminense</h3><p class="unit">R$ 10,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 24,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Chaveiro Nome Jesus" src="imagens/produtos/chaveiro-nome-jesus.png" loading="lazy"></div><div class="info"><h3>Chaveiro Nome Jesus</h3><p class="unit">R$ 8,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 21,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Chaveiro Nossa Senhora Aparecida Duplo" src="imagens/produtos/chaveiro-nossa-senhora-aparecida-duplo.png" loading="lazy"></div><div class="info"><h3>Chaveiro Nossa Senhora Aparecida Duplo</h3><p class="unit">R$ 8,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 21,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Chaveiro Nossa Senhora Aparecida Simples" src="imagens/produtos/chaveiro-nossa-senhora-aparecida-simples.png" loading="lazy"></div><div class="info"><h3>Chaveiro Nossa Senhora Aparecida Simples</h3><p class="unit">R$ 6,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 15,00</p><p class="tier">5 peças · R$ 20,00</p><p class="tier">10 peças · R$ 30,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Chaveiro Polvo Articulado" src="imagens/produtos/chaveiro-polvo-articulado.jpg" loading="lazy"></div><div class="info"><h3>Chaveiro Polvo Articulado</h3><p class="unit">R$ 14,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 36,00</p><p class="tier">5 peças · R$ 50,00</p><p class="tier">10 peças · R$ 80,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Chaveiro Rosa" src="imagens/produtos/chaveiro-rosa.png" loading="lazy"></div><div class="info"><h3>Chaveiro Rosa</h3><p class="unit">R$ 8,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 21,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Chaveiro Rosa Completo" src="imagens/produtos/chaveiro-rosa-completo.png" loading="lazy"></div><div class="info"><h3>Chaveiro Rosa Completo</h3><p class="unit">R$ 8,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 21,00</p><p class="tier">5 peças · R$ 30,00</p><p class="tier">10 peças · R$ 40,00</p></div></article></div></section><section id="pecas-religiosas"><h2>Peças Religiosas</h2><div class="grid"><article class="card"><div class="photo" style=""><img alt="Bom Pastor" src="imagens/produtos/bom-pastor.png" loading="lazy"></div><div class="info"><h3>Bom Pastor</h3><p class="unit">R$ 32,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 90,00</p><p class="tier">5 peças · R$ 140,00</p><p class="tier">10 peças · R$ 260,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Busto São Miguel 14 cm" src="imagens/produtos/busto-sao-miguel-14-cm.png" loading="lazy"></div><div class="info"><h3>Busto São Miguel 14 cm</h3><p class="unit">R$ 40,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 114,00</p><p class="tier">5 peças · R$ 180,00</p><p class="tier">10 peças · R$ 340,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Cordeiro e a Cruz" src="imagens/produtos/cordeiro-e-a-cruz.png" loading="lazy"></div><div class="info"><h3>Cordeiro e a Cruz</h3><p class="unit">R$ 18,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 48,00</p><p class="tier">5 peças · R$ 75,00</p><p class="tier">10 peças · R$ 140,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Cruz Sagrada 14 cm" src="imagens/produtos/cruz-sagrada-14-cm.jpg" loading="lazy"></div><div class="info"><h3>Cruz Sagrada 14 cm</h3><p class="unit">R$ 30,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 84,00</p><p class="tier">5 peças · R$ 130,00</p><p class="tier">10 peças · R$ 240,00</p></div></article><article class="card"><div class="photo" style="">Foto em breve</div><div class="info"><h3>Espírito Santo – Pomba da Paz 14 cm</h3><p class="unit">R$ 32,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 90,00</p><p class="tier">5 peças · R$ 140,00</p><p class="tier">10 peças · R$ 260,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Jesus Sentado" src="imagens/produtos/jesus-sentado.png" loading="lazy"></div><div class="info"><h3>Jesus Sentado</h3><p class="unit">R$ 25,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 69,00</p><p class="tier">5 peças · R$ 105,00</p><p class="tier">10 peças · R$ 190,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Leão de Judá" src="imagens/produtos/leao-de-juda.png" loading="lazy"></div><div class="info"><h3>Leão de Judá</h3><p class="unit">R$ 35,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 99,00</p><p class="tier">5 peças · R$ 155,00</p><p class="tier">10 peças · R$ 290,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Nossa Senhora" src="imagens/produtos/nossa-senhora.png" loading="lazy"></div><div class="info"><h3>Nossa Senhora</h3><p class="unit">R$ 18,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 48,00</p><p class="tier">5 peças · R$ 70,00</p><p class="tier">10 peças · R$ 120,00</p></div></article><article class="card"><div class="photo" style="">Foto em breve</div><div class="info"><h3>Porta-Terço Nossa Senhora</h3><p class="unit">R$ 28,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 78,00</p><p class="tier">5 peças · R$ 120,00</p><p class="tier">10 peças · R$ 220,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Sagrada Família 14 cm" src="imagens/produtos/sagrada-familia-14-cm.png" loading="lazy"></div><div class="info"><h3>Sagrada Família 14 cm</h3><p class="unit">R$ 45,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 129,00</p><p class="tier">5 peças · R$ 205,00</p><p class="tier">10 peças · R$ 390,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Sagrada Família Poligonal 10 cm" src="imagens/produtos/sagrada-familia-poligonal-10-cm.png" loading="lazy"></div><div class="info"><h3>Sagrada Família Poligonal 10 cm</h3><p class="unit">R$ 25,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 69,00</p><p class="tier">5 peças · R$ 105,00</p><p class="tier">10 peças · R$ 190,00</p></div></article><article class="card"><div class="photo" style="">Foto em breve</div><div class="info"><h3>Santo Cristo</h3><p class="unit">R$ 45,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 129,00</p><p class="tier">5 peças · R$ 205,00</p><p class="tier">10 peças · R$ 390,00</p></div></article></div></section><section id="decoracao-e-presentes"><h2>Decoração e Presentes</h2><div class="grid"><article class="card"><div class="photo" style=""><img alt="Pequeno Príncipe" src="imagens/produtos/pequeno-principe.png" loading="lazy"></div><div class="info"><h3>Pequeno Príncipe</h3><p class="unit">R$ 28,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 78,00</p><p class="tier">5 peças · R$ 120,00</p><p class="tier">10 peças · R$ 220,00</p></div></article><article class="card"><div class="photo" style=""><img alt="Rosa Abstrata 13 cm" src="imagens/produtos/rosa-abstrata-13-cm.png" loading="lazy"></div><div class="info"><h3>Rosa Abstrata 13 cm</h3><p class="unit">R$ 26,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 72,00</p><p class="tier">5 peças · R$ 110,00</p><p class="tier">10 peças · R$ 200,00</p></div></article></div></section><section id="brinquedos"><h2>Brinquedos</h2><div class="grid"><article class="card"><div class="photo" style=""><img alt="Cubo Infinito Hexagonal" src="imagens/produtos/cubo-infinito-hexagonal.jpg" loading="lazy"></div><div class="info"><h3>Cubo Infinito Hexagonal</h3><p class="unit">R$ 25,00</p><p class="label">1 peça</p><p class="tier">3 peças · R$ 69,00</p><p class="tier">5 peças · R$ 105,00</p><p class="tier">10 peças · R$ 190,00</p></div></article></div></section><footer><h2>Fale com a One Impress 3D</h2><div class="contact-actions"><a class="contact-button whatsapp" href="https://wa.me/5586981802347"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.7a8 8 0 0 1-11.9 7L4 20l1.2-3.9A8 8 0 1 1 20 11.7Z"/><path d="M9 8.3c.2-.2.5-.2.7.1l.9 1.4-.6.8c.5 1.1 1.2 1.8 2.3 2.4l.9-.7 1.4.9c.3.2.3.5.1.7-.7.7-1.6.9-2.4.5-2.4-1.1-3.4-2.1-4.1-4.1-.2-.7.1-1.5.8-2Z"/></svg>WhatsApp</a><a class="contact-button instagram" href="https://www.instagram.com/oneimpress3d/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r=".7" fill="currentColor"/></svg>Instagram</a></div></footer></main><script>
+const categoryByName = {"Chaveiro Botafogo":"chaveiros","Chaveiro Cruz Foi por você":"chaveiros","Chaveiro Cruz Jesus Vive":"chaveiros","Chaveiro do Vasco":"chaveiros","Chaveiro EJC":"chaveiros","Chaveiro Flamengo":"chaveiros","Chaveiro Fluminense":"chaveiros","Chaveiro Nome Jesus":"chaveiros","Chaveiro Nossa Senhora Aparecida Duplo":"chaveiros","Chaveiro Nossa Senhora Aparecida Simples":"chaveiros","Chaveiro Polvo Articulado":"chaveiros","Chaveiro Rosa":"chaveiros","Chaveiro Rosa Completo":"chaveiros","Bom Pastor":"pecas-religiosas","Busto São Miguel 14 cm":"pecas-religiosas","Cordeiro e a Cruz":"pecas-religiosas","Cruz Sagrada 14 cm":"pecas-religiosas","Espírito Santo – Pomba da Paz 14 cm":"pecas-religiosas","Jesus Sentado":"pecas-religiosas","Leão de Judá":"pecas-religiosas","Nossa Senhora":"pecas-religiosas","Porta-Terço Nossa Senhora":"pecas-religiosas","Sagrada Família 14 cm":"pecas-religiosas","Sagrada Família Poligonal 10 cm":"pecas-religiosas","Santo Cristo":"pecas-religiosas","Cubo Infinito Hexagonal":"brinquedos","Pequeno Príncipe":"decoracao-e-presentes","Rosa Abstrata 13 cm":"decoracao-e-presentes"};
+const money = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
+const cardTemplate = document.querySelector('.card:has(img)').cloneNode(true);
+
+function placeholder(photo, message) {
+  photo.replaceChildren(message);
 }
 
-function productCard(product) {
-  const card = document.createElement('article');
-  if (product.imagem) {
-    const photo = document.createElement('img');
-    photo.alt = product.nome;
-    photo.loading = 'lazy';
-    photo.addEventListener('load', () => {
-      photo.classList.toggle('portrait', photo.naturalHeight > photo.naturalWidth);
-    }, { once: true });
-    photo.addEventListener('error', () => {
-      photo.replaceWith(textElement('div', 'Foto indisponível', 'photo-placeholder'));
-    }, { once: true });
-    card.append(photo);
-    photo.src = product.imagem;
+function renderProduct(product) {
+  const card = cardTemplate.cloneNode(true);
+  const photo = card.querySelector('.photo');
+  if (typeof product.imagem === 'string' && product.imagem.startsWith('imagens/')) {
+    const image = document.createElement('img');
+    image.alt = product.nome;
+    image.loading = 'lazy';
+    image.addEventListener('error', () => placeholder(photo, 'Foto indisponível'), { once: true });
+    image.src = product.imagem;
+    photo.replaceChildren(image);
   } else {
-    card.append(textElement('div', 'Foto em breve', 'photo-placeholder'));
+    placeholder(photo, 'Foto em breve');
   }
-  card.append(textElement('h2', product.nome));
-  const tiers = document.createElement('dl');
-  tiers.className = 'tiers';
-  for (const count of [1, 3, 5, 10]) {
-    const tier = document.createElement('div');
-    tier.append(textElement('dt', count === 1 ? '1 peça' : count + '+ peças'));
-    const price = product.precosPorPeca?.[count];
-    const priceLabel = Number.isFinite(price) && price > 0 ? money.format(price) : 'Sob consulta';
-    tier.append(textElement('dd', priceLabel));
-    tiers.append(tier);
-  }
-  card.append(tiers);
-  if (product.descricao) card.append(textElement('p', product.descricao));
+  card.querySelector('h3').textContent = product.nome;
+  const priceFor = count => {
+    const unit = product.precosPorPeca?.[count];
+    return Number.isFinite(unit) && unit > 0 ? money.format(Math.round(unit * count * 100) / 100) : 'Sob consulta';
+  };
+  card.querySelector('.unit').textContent = priceFor(1);
+  card.querySelectorAll('.tier').forEach((tier, index) => {
+    const count = [3, 5, 10][index];
+    tier.textContent = count + ' peças · ' + priceFor(count);
+  });
   return card;
 }
 
-async function loadCatalog() {
-  if (location.protocol === 'file:') {
-    return JSON.parse(document.querySelector('#offline').textContent);
-  }
+async function refreshCatalog() {
   const response = await fetch('./produtos.json', { cache: 'no-cache' });
-  if (!response.ok) throw new Error('Falha ao carregar os produtos');
-  return response.json();
+  if (!response.ok) return;
+  const products = await response.json();
+  if (!Array.isArray(products)) return;
+  const grouped = new Map([...document.querySelectorAll('main section[id]')].map(section => [section.id, []]));
+  for (const product of products.filter(p => typeof p?.nome === 'string' && p.nome.trim()).sort((a,b) => a.nome.localeCompare(b.nome, 'pt-BR'))) {
+    const category = product.categoria ?? categoryByName[product.nome];
+    const fallback = /^chaveiro\b/i.test(product.nome) ? 'chaveiros' : 'decoracao-e-presentes';
+    (grouped.get(category) ?? grouped.get(fallback)).push(renderProduct(product));
+  }
+  if (![...grouped.values()].some(cards => cards.length)) return;
+  for (const [category, cards] of grouped) {
+    document.getElementById(category).querySelector('.grid').replaceChildren(...cards);
+  }
 }
 
-loadCatalog().then(products => {
-  if (!Array.isArray(products)) throw new Error('Formato inválido do catálogo');
-  const sortedProducts = products
-    .filter(product => typeof product?.nome === 'string' && product.nome.trim())
-    .sort((first, second) => first.nome.localeCompare(second.nome, 'pt-BR'));
-  if (!sortedProducts.length) {
-    status.textContent = 'Nenhum produto disponível no momento.';
-    return;
-  }
-  listing.replaceChildren(...sortedProducts.map(productCard));
-}).catch(() => {
-  status.textContent = 'Não foi possível carregar o catálogo. Recarregue a página para tentar novamente.';
-});
-</script>
-</html>
+if (location.protocol !== 'file:') refreshCatalog().catch(() => {});
+</script></html>
