@@ -180,6 +180,17 @@
     }
   },
   {
+    "nome": "Cubo Infinito Micro",
+    "categoria": "brinquedos",
+    "imagem": "imagens/produtos/cubo-infinito-micro.jpg",
+    "precosPorPeca": {
+      "1": 19,
+      "3": 17,
+      "5": 15,
+      "10": 13
+    }
+  },
+  {
     "nome": "Espírito Santo – Pomba da Paz 14 cm",
     "imagem": null,
     "precosPorPeca": {
