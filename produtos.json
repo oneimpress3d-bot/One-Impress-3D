@@ -20,6 +20,16 @@
     }
   },
   {
+    "nome": "Chaveiro Botafogo",
+    "imagem": null,
+    "precosPorPeca": {
+      "1": 10,
+      "3": 8,
+      "5": 6,
+      "10": 4
+    }
+  },
+  {
     "nome": "Chaveiro Cruz Foi por você",
     "imagem": "imagens/produtos/chaveiro-cruz-foi-por-voce.png",
     "precosPorPeca": {
