@@ -264,6 +264,17 @@
     }
   },
   {
+    "nome": "Nossa Senhora com Detalhes 12 cm",
+    "imagem": "imagens/produtos/nossa-senhora-com-detalhes.jpg",
+    "categoria": "pecas-religiosas",
+    "precosPorPeca": {
+      "1": 32,
+      "3": 30,
+      "5": 28,
+      "10": 26
+    }
+  },
+  {
     "nome": "Pequeno Príncipe",
     "imagem": "imagens/produtos/pequeno-principe.png",
     "precosPorPeca": {
