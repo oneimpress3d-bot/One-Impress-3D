@@ -7,7 +7,8 @@
       "3": 30,
       "5": 28,
       "10": 26
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Busto São Miguel 14 cm",
@@ -17,7 +18,8 @@
       "3": 38,
       "5": 36,
       "10": 34
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Chaveiro Botafogo",
@@ -27,7 +29,8 @@
       "3": 8,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Cruz Foi por você",
@@ -37,7 +40,8 @@
       "3": 7,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Cruz Jesus Vive",
@@ -47,7 +51,8 @@
       "3": 7,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro do Vasco",
@@ -57,7 +62,8 @@
       "3": 8,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro EJC",
@@ -67,7 +73,8 @@
       "3": 7,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Flamengo",
@@ -77,7 +84,8 @@
       "3": 8,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Fluminense",
@@ -87,7 +95,8 @@
       "3": 8,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Giratório Nossa Senhora",
@@ -108,7 +117,8 @@
       "3": 7,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Nossa Senhora Aparecida Duplo",
@@ -118,7 +128,8 @@
       "3": 7,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Nossa Senhora Aparecida Simples",
@@ -128,7 +139,8 @@
       "3": 5,
       "5": 4,
       "10": 3
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Polvo Articulado",
@@ -138,7 +150,8 @@
       "3": 12,
       "5": 10,
       "10": 8
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Rosa",
@@ -148,7 +161,8 @@
       "3": 7,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Rosa Completo",
@@ -158,7 +172,8 @@
       "3": 7,
       "5": 6,
       "10": 4
-    }
+    },
+    "categoria": "chaveiros"
   },
   {
     "nome": "Chaveiro Rosto de Cristo",
@@ -190,7 +205,8 @@
       "3": 16,
       "5": 15,
       "10": 14
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Cruz Sagrada 14 cm",
@@ -200,7 +216,8 @@
       "3": 28,
       "5": 26,
       "10": 24
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Cubo Infinito Hexagonal",
@@ -210,7 +227,8 @@
       "3": 23,
       "5": 21,
       "10": 19
-    }
+    },
+    "categoria": "brinquedos"
   },
   {
     "nome": "Cubo Infinito Micro",
@@ -231,7 +249,8 @@
       "3": 30,
       "5": 28,
       "10": 26
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Jesus Sentado",
@@ -241,7 +260,8 @@
       "3": 23,
       "5": 21,
       "10": 19
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Leão de Judá",
@@ -251,7 +271,8 @@
       "3": 33,
       "5": 31,
       "10": 29
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Nossa Senhora",
@@ -261,7 +282,8 @@
       "3": 16,
       "5": 14,
       "10": 12
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Nossa Senhora Aparecida Ornamentada",
@@ -293,7 +315,8 @@
       "3": 26,
       "5": 24,
       "10": 22
-    }
+    },
+    "categoria": "decoracao-e-presentes"
   },
   {
     "nome": "Porta-Terço Nossa Senhora",
@@ -303,7 +326,8 @@
       "3": 26,
       "5": 24,
       "10": 22
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Rosa Abstrata 13 cm",
@@ -313,7 +337,8 @@
       "3": 24,
       "5": 22,
       "10": 20
-    }
+    },
+    "categoria": "decoracao-e-presentes"
   },
   {
     "nome": "Sagrada Família 14 cm",
@@ -323,7 +348,8 @@
       "3": 43,
       "5": 41,
       "10": 39
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Sagrada Família Poligonal 10 cm",
@@ -333,7 +359,8 @@
       "3": 23,
       "5": 21,
       "10": 19
-    }
+    },
+    "categoria": "pecas-religiosas"
   },
   {
     "nome": "Santo Cristo",
@@ -343,6 +370,7 @@
       "3": 43,
       "5": 41,
       "10": 39
-    }
+    },
+    "categoria": "pecas-religiosas"
   }
 ]
