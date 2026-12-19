@@ -222,12 +222,12 @@
   },
   {
     "nome": "Nossa Senhora",
-    "imagem": "imagens/produtos/nossa-senhora.png",
+    "imagem": "imagens/produtos/nossa-senhora-preto-branco.jpg",
     "precosPorPeca": {
-      "1": 18,
-      "3": 16,
-      "5": 14,
-      "10": 12
+      "1": 12,
+      "3": 10,
+      "5": 8,
+      "10": 6
     }
   },
   {
