@@ -242,6 +242,17 @@
     }
   },
   {
+    "nome": "Nossa Senhora Aparecida Ornamentada",
+    "categoria": "pecas-religiosas",
+    "imagem": "imagens/produtos/nossa-senhora-preto-branco.jpg",
+    "precosPorPeca": {
+      "1": 12,
+      "3": 10,
+      "5": 8,
+      "10": 6
+    }
+  },
+  {
     "nome": "Pequeno Príncipe",
     "imagem": "imagens/produtos/pequeno-principe.png",
     "precosPorPeca": {
