@@ -90,6 +90,17 @@
     }
   },
   {
+    "nome": "Chaveiro Giratório Nossa Senhora",
+    "imagem": "imagens/produtos/chaveiro-giratorio-nossa-senhora.jpg",
+    "categoria": "chaveiros",
+    "precosPorPeca": {
+      "1": 8.5,
+      "3": 6.5,
+      "5": 4.5,
+      "10": 2.5
+    }
+  },
+  {
     "nome": "Chaveiro Nome Jesus",
     "imagem": "imagens/produtos/chaveiro-nome-jesus.png",
     "precosPorPeca": {
